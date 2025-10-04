@@ -47,7 +47,7 @@ Each caught diamond increases your score and makes the game faster!
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/catch-the-diamonds.git
+   git clone https://github.com/EbrerRamen/catch-the-diamonds.git
    cd catch-the-diamonds
 2. Install dependencies:
    ```bash
