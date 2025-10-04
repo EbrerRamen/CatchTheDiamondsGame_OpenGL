@@ -53,6 +53,7 @@ Each caught diamond increases your score and makes the game faster!
    ```bash
    pip install PyOpenGL PyOpenGL_accelerate
 3. Run the game
+   ```bash
    python catch_the_diamonds.py
 
 ---
